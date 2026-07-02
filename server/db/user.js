@@ -1,6 +1,6 @@
 const { STRING, INTEGER, BIGINT, UUID, UUIDV4, BOOLEAN } = require("sequelize");
 const db = require("./database");
-const bcrypt = require("bcrypt");
+const bcrypt = require('bcryptjs')
 //Leaving some keys commented out to simplify building tier one routes/tests/components
 
 const User = db.define(
